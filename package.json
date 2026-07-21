@@ -177,12 +177,12 @@
     "@types/lodash": "^4.14.104",
     "@types/mocha": "^2.2.32",
     "@types/node": "^6.0.40",
-    "mocha": "^2.3.3",
+    "mocha": "^11.7.6",
     "tslint": "^5.7.0",
     "typescript": "^2.0.3",
-    "vscode": "^1.1.10"
+    "vscode": "^1.1.37"
   },
   "dependencies": {
-    "lodash": "^4.17.5"
+    "lodash": "^4.18.1"
   }
 }
